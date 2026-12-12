@@ -513,3 +513,12 @@ h1, h2, h3, .brand, .stat-num, .btn, .timeline h3, .card h3 {
   .hero-grid { grid-template-columns: 1fr; }
   .hero-photo { width: 220px; max-width: 220px; justify-self: start; }
 }
+
+/* Retour au thème clair, écriture en bleu ciel */
+:root { --sky-text: #2f9fd8; }
+:root[data-theme="dark"] { --sky-text: #7fcbf0; }
+.hero-name span,
+.eyebrow,
+.section-title span { color: var(--sky-text); }
+.hero-name span { font-style: italic; }
+.section-title span { font-family: var(--font-sans); }
