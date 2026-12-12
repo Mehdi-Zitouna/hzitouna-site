@@ -317,3 +317,63 @@ a:hover { text-decoration: underline; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- Bande de repères ---------- */
+.stats {
+  max-width: var(--maxw);
+  margin: 0 auto 1rem;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.stat {
+  border-top: 2px solid var(--accent);
+  padding: 1.25rem 0 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.stat-num {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.stat-label { font-size: 0.9rem; color: var(--ink-soft); }
+
+/* ---------- Lien LinkedIn ---------- */
+.btn-link {
+  color: var(--accent);
+  padding-left: 0.4rem;
+  padding-right: 0.4rem;
+}
+.btn-link:hover { text-decoration: underline; }
+
+/* ---------- Apparition au défilement ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- En-tête au défilement ---------- */
+.site-header { transition: box-shadow 0.3s ease; }
+.site-header.is-scrolled { box-shadow: 0 6px 24px rgba(20, 33, 61, 0.08); }
+
+/* ---------- Adaptations mobiles des repères ---------- */
+@media (max-width: 800px) {
+  .stats { grid-template-columns: repeat(2, 1fr); padding: 0 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
