@@ -505,3 +505,11 @@ h1, h2, h3, .brand, .stat-num, .btn, .timeline h3, .card h3 {
 @media (max-width: 900px) {
   .hero-photo { max-width: 300px; justify-self: start; }
 }
+
+/* Photo petite, à droite, comme avant */
+.hero-grid { grid-template-columns: 1fr 260px; gap: 3rem; align-items: start; }
+.hero-photo { width: 260px; max-width: 260px; justify-self: end; }
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-photo { width: 220px; max-width: 220px; justify-self: start; }
+}
