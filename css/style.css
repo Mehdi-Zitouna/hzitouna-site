@@ -493,3 +493,15 @@ h1, h2, h3, .brand, .stat-num, .btn, .timeline h3, .card h3 {
   .site-header { flex-direction: row; flex-wrap: wrap; }
   .hero { padding: 5rem 1.5rem 3rem; }
 }
+
+/* Taille de la photo dans le hero : plus contenue */
+.hero-grid { align-items: start; }
+.hero-photo {
+  width: 100%;
+  max-width: 340px;
+  justify-self: end;
+  margin-top: 0.5rem;
+}
+@media (max-width: 900px) {
+  .hero-photo { max-width: 300px; justify-self: start; }
+}
