@@ -112,15 +112,17 @@ a:hover { text-decoration: underline; }
   aspect-ratio: 4 / 5;
   border-radius: var(--radius);
   overflow: hidden;
-  background: var(--paper-alt);
+  background: var(--paper);
   position: relative;
 }
 
+/* Le fond blanc de la photo se fond dans la couleur du site */
 .hero-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+  mix-blend-mode: multiply;
 }
 
 .hero-photo .photo-placeholder {
