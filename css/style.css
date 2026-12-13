@@ -515,7 +515,7 @@ h1, h2, h3, .brand, .stat-num, .btn, .timeline h3, .card h3 {
 }
 
 /* Retour au thème clair, écriture en bleu ciel */
-:root { --sky-text: #2f9fd8; }
+:root { --sky-text: #1b74ad; }
 :root[data-theme="dark"] { --sky-text: #7fcbf0; }
 .hero-name span,
 .eyebrow,
